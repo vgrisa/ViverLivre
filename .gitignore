@@ -1,0 +1,23 @@
+# Dependências (se futuramente usar Node)
+node_modules/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# SO / Ambiente
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Builds
+/dist/
+/build/
+
+# Outros
+*.tmp
+*.cache
