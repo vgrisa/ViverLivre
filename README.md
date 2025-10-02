@@ -12,7 +12,7 @@ SiteMadu/
 ```
 
 ## Como editar conteúdo
-1. Abra `index.html` e ajuste textos nas seções: Hero, Quem Somos, Nossa Abordagem, Atividades e Contato.
+1. Abra `index.html` e ajuste textos nas seções: Quem Somos, Nossa Abordagem, Atividades e Contato.
 2. Para atualizar a lista de atividades recentes edite o array `atividades` em `js/main.js` (cada item tem: `titulo`, `descricao`, `data` (YYYY-MM-DD) e `tipo`).
 3. Adicione imagens (fotos de eventos, antes/depois, horta etc.) em `assets/` e insira com `<img src="assets/minha-imagem.jpg" alt="Descrição da imagem" />`.
 4. Para novos pilares, duplique um bloco `.pilar` dentro da grade em `index.html`.
